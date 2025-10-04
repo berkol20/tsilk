@@ -1,0 +1,14 @@
+function kartal(value: string): string;
+function kartal(value: number): string;
+
+function kartal(value: any): string {
+  if (typeof value === "string") {
+    return `Ad: ${value}`;
+  } else if (typeof value === "number") {
+    return `yaş: ${value}`;
+  }
+  return "bilinmeyen";
+}
+
+console.log(kartal("Bedirhan")); 
+console.log(kartal(23)); 
